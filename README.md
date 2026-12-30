@@ -322,6 +322,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg" height="14"/> [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video's subtitles
 
 <br />
+- [Giky API MCP](https://github.com/GikyAPI/gikyapi-mcp) - Official hosted Streamable HTTP (`https://gikyapi.com/mcp`) and local stdio MCP server for 55+ AI image, video, music, and 3D models (Seedance 2.5, Kling 4.0, Veo 3.1, Sora 2, Nano Banana 3, Seedream 5, Suno).
 
 ## 🎮 <a name="gaming"></a>Gaming
 
